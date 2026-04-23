@@ -1,30 +1,23 @@
+🎮 Tic Tac Toe Game (Java)
+This is a simple Tic Tac Toe game built using Java. The game allows two players to play against each other on a 3x3 grid, taking turns marking X and O.
 
-Players take turns clicking empty boxes
+The program checks for winning conditions after every move, including rows, columns, and diagonals. It also detects draws when all cells are filled without a winner.
 
-X always starts first
+✨ Features:
+Two-player gameplay (X and O)
 
-Game checks for a winner after every move
+Turn-based input system
 
-If a player wins, the winning line is highlighted and a popup appears
+Win detection (rows, columns, diagonals)
 
-Reset button clears the board and starts a new game
+Draw detection
 
-🎯 Purpose of Project
-This project was built to practice:
+Simple console-based interface
 
-Java GUI development using Swing
+🛠️ Technologies Used:
+Java (Core Java)
 
-Event handling in Java
+Console/Terminal for input and output
 
-Game logic implementation
-
-Basic UI/UX design in desktop applications
-
-🚀 Future Improvements
-Add single-player mode (AI opponent)
-
-Add score tracking system
-
-Improve UI design with modern themes
-
-Add animations and better sound effects
+🎯 Purpose:
+This project was created to understand basic logic building, loops, arrays, and condition checking in Java.
